@@ -1,0 +1,10 @@
+.venv/
+.venv/*
+
+output/
+output/*
+
+__pycache__/
+*.pyc
+
+models/
